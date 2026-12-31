@@ -67,6 +67,21 @@ const ACHIEVEMENTS = {
 
 const PROJECTS = [
   {
+    title: "Slotterhouse",
+    description:
+      "A 3D survival roguelite that runs in your browser, with nothing to install. Fight off hundreds of monsters, stack ridiculous upgrades, ride a giant worm, and try not to lose everything to a gambling scarecrow. Play solo or in a private room with up to three friends, on a laptop or a phone.",
+    link: "https://slotterhouse.party",
+    technologies: [
+      "TypeScript",
+      "Three.js",
+      "React",
+      "Blender",
+      "Cloudflare Workers",
+      "D1",
+      "Durable Objects",
+    ],
+  },
+  {
     title: "My UCL XI",
     description:
       "Plan your Champions League Fantasy matchday in minutes. Import your squad from a screenshot, compare fixture difficulty, and use projected points and AI player research to pick your XI, transfers and chips.",
